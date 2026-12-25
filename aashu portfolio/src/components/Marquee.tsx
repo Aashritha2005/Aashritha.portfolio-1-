@@ -10,7 +10,7 @@ const items = [
   { text: "AWS & DOCKER DEPLOYMENTS", icon: <Cloud className="w-4 h-4 text-blue-400" /> },
   { text: "CISCO CCNA CERTIFIED", icon: <Award className="w-4 h-4 text-brand" /> },
   { text: "SMART INDIA HACKATHON '25", icon: <Rocket className="w-4 h-4 text-amber-400" /> },
-  { text: "B.TECH CSE (8.5 CGPA)", icon: <Sparkles className="w-4 h-4 text-brand" /> },
+  { text: "B.TECH CSE (8.27 CGPA)", icon: <Sparkles className="w-4 h-4 text-brand" /> },
 ];
 
 export default function Marquee() {

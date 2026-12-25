@@ -20,7 +20,7 @@ export default function About() {
       icon: <GraduationCap className="w-5 h-5 text-brand dark:text-brand-accent" />,
       title: "Academic Excellence",
       subtitle: "B.Tech in CSE @ CMRGI",
-      detail: "8.5 CGPA • Intermediate: 94.3% • SSC: 10/10 CGPA"
+      detail: "8.27 CGPA • Intermediate: 94.3% • SSC: 10/10 CGPA"
     },
     {
       icon: <Code2 className="w-5 h-5 text-brand dark:text-brand-accent" />,
@@ -153,7 +153,7 @@ export default function About() {
 
             {/* Biography Paragraphs */}
             <p className="text-sm sm:text-base text-neutral-700 dark:text-neutral-300 leading-relaxed font-normal mb-4">
-              I am a Computer Science undergraduate at <strong className="font-bold text-neutral-900 dark:text-white">CMR Group of Institutions (CGPA: 8.5)</strong> with a deep passion for building robust, scalable applications. My engineering philosophy blends solid computer science foundations—Object-Oriented Programming, Operating Systems, and Networking—with modern, production-grade tools.
+              I am a Computer Science undergraduate at <strong className="font-bold text-neutral-900 dark:text-white">CMR Group of Institutions (CGPA: 8.27)</strong> with a deep passion for building robust, scalable applications. My engineering philosophy blends solid computer science foundations—Object-Oriented Programming, Operating Systems, and Networking—with modern, production-grade tools.
             </p>
 
             <p className="text-xs sm:text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed font-normal mb-8">
