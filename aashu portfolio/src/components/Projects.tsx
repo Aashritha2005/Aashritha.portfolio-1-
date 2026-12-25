@@ -12,7 +12,7 @@ interface ProjectItem {
   technologies: string[];
   image: string;
   github: string;
-  live: string;
+  live?: string;
   colorLight: string;
   colorDark: string;
   accent: string;
@@ -21,55 +21,87 @@ interface ProjectItem {
 const projects: ProjectItem[] = [
   {
     id: 1,
-    category: "FULL-STACK WEB APP • 2025",
+    category: "FULL-STACK WEB APP",
     title: "Campus Clubs Hub",
-    description: "A comprehensive full-stack web application designed for campus club management, event registration, memberships, and official announcements. Features secure JWT authentication, role-based authorization, and verified REST APIs.",
-    technologies: ["React.js", "Node.js", "Express.js", "MongoDB", "Prisma ORM", "JWT"],
+    description: "A club and event platform for college campuses: seat-limited event registration with an automatic waitlist, organizer check-in and CSV exports. One atomic MongoDB update per seat, so nobody double-books.",
+    technologies: ["Next.js", "React", "Node.js", "Express", "MongoDB", "JWT"],
     image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80",
-    github: "https://github.com/Aashritha2005",
-    live: "https://github.com/Aashritha2005",
+    github: "https://github.com/Aashritha2005/Campus-Clubs-Hub",
     colorLight: "#ffffff",
     colorDark: "#181f1c",
     accent: "#3bb18c",
   },
   {
     id: 2,
-    category: "AI & RAG ARCHITECTURE • 2025",
-    title: "Enterprise AI Knowledge Assistant Platform",
-    description: "An AI-powered knowledge assistant platform built using FastAPI and Retrieval-Augmented Generation (RAG) for semantic document search and question answering. Integrated ChromaDB vector embeddings, PostgreSQL, AWS S3/EC2, and Docker CI/CD.",
-    technologies: ["FastAPI", "RAG", "React.js", "TypeScript", "ChromaDB", "Docker", "AWS"],
-    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
-    github: "https://github.com/Aashritha2005",
-    live: "https://github.com/Aashritha2005",
+    category: "AI & RAG ARCHITECTURE",
+    title: "Campus Policy Finder",
+    description: "Ask about college rules and get the exact handbook page it came from. Hybrid BM25 and embedding retrieval, answered extractively so it cannot invent text: it refuses what the handbooks do not cover.",
+    technologies: ["FastAPI", "Python", "RAG", "BM25", "Embeddings", "PDF"],
+    image: "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1200&q=80",
+    github: "https://github.com/Aashritha2005/Enterprise-AI-Knowledge-Assistant",
     colorLight: "#f4faf7",
     colorDark: "#152126",
     accent: "#35c497",
   },
   {
     id: 3,
-    category: "ALGORITHMS & DATA STRUCTURES",
-    title: "Algorithmic Problem Solving Suite",
-    description: "Over 200+ Data Structures and Algorithms problems solved on LeetCode with the prestigious 100 Days Badge streak. Deep focus on trees, dynamic programming, graphs, OOP design, and computational efficiency.",
-    technologies: ["Java", "Python", "C++", "DSA", "Algorithms", "LeetCode 200+"],
-    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
-    github: "https://github.com/Aashritha2005",
-    live: "https://github.com/Aashritha2005",
+    category: "AI SAFETY & GUARDRAILS",
+    title: "Campus Policy Guardrails",
+    description: "Input, context and output guardrails plus an 83-case red-team suite for the policy bot. Blocks prompt injection and obfuscated payloads, and checks every citation against the page it names.",
+    technologies: ["Java 17", "Maven", "Prompt Injection", "Red Teaming", "RAG"],
+    image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1200&q=80",
+    github: "https://github.com/Aashritha2005/campus-policy-guardrails",
     colorLight: "#ffffff",
     colorDark: "#1c1b26",
     accent: "#3bb18c",
   },
   {
     id: 4,
-    category: "HACKATHON INNOVATION • 2025",
-    title: "Smart India Hackathon (SIH '25) Level 1",
-    description: "Collaborated in an agile multidisciplinary team to architect an innovative real-world software solution for SIH 2025 Level 1. Focused on scalable API design, high-performance UI components, and reliable data modeling.",
-    technologies: ["React.js", "Python", "REST APIs", "Cloud Architecture", "Agile"],
-    image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80",
-    github: "https://github.com/Aashritha2005",
-    live: "https://github.com/Aashritha2005",
+    category: "LLM + DATABASES",
+    title: "NL2SQL Agent",
+    description: "Ask a database questions in plain English. A local model writes the SQL, a parser-based guard allows one SELECT, and a read-only connection refuses writes even if the guard is bypassed.",
+    technologies: ["Java 17", "Spring Boot", "Spring AI", "SQLite", "Ollama"],
+    image: "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&w=1200&q=80",
+    github: "https://github.com/Aashritha2005/nl2sql-agent",
     colorLight: "#f5f9f6",
     colorDark: "#19221c",
     accent: "#38c899",
+  },
+  {
+    id: 5,
+    category: "EVALUATION & METRICS",
+    title: "RAG Eval Harness",
+    description: "Scores the policy bot on 40 hand-written questions: page hit rate, MRR, faithfulness, and whether it refuses what it cannot answer. It caught a bug that refused two-thirds of answerable questions.",
+    technologies: ["Python", "RAG Evaluation", "BM25", "Metrics"],
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
+    github: "https://github.com/Aashritha2005/rag-eval-harness",
+    colorLight: "#ffffff",
+    colorDark: "#181f1c",
+    accent: "#3bb18c",
+  },
+  {
+    id: 6,
+    category: "AI TOOLING · MCP",
+    title: "Campus Toolkit MCP",
+    description: "An MCP server in Java giving an AI assistant three student tools: SGPA and CGPA maths, how many classes can still be missed, and a day-by-day study plan from a list of deadlines.",
+    technologies: ["Java 17", "MCP", "JSON-RPC", "Maven"],
+    image: "https://images.unsplash.com/photo-1587620962725-abab7fe55159?auto=format&fit=crop&w=1200&q=80",
+    github: "https://github.com/Aashritha2005/campus-toolkit-mcp",
+    colorLight: "#f4faf7",
+    colorDark: "#152126",
+    accent: "#35c497",
+  },
+  {
+    id: 7,
+    category: "TESTING & RELIABILITY",
+    title: "Service Health & API Test Kit",
+    description: "A Postman and Newman suite with 28 assertions across valid, malformed and duplicate requests, plus a Python health checker that tells a connectivity failure from an app failure.",
+    technologies: ["Postman", "Newman", "Python", "GitHub Actions", "CI"],
+    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+    github: "https://github.com/Aashritha2005/Service-Health-and-API-Test-Kit",
+    colorLight: "#ffffff",
+    colorDark: "#1c1b26",
+    accent: "#3bb18c",
   }
 ];
 
@@ -116,7 +148,7 @@ function StackingProjectCard({
             </span>
           </div>
           <span className="text-xs font-mono font-bold text-neutral-400 dark:text-neutral-500">
-            0{project.id} / 04
+            {String(project.id).padStart(2, '0')} / {String(projects.length).padStart(2, '0')}
           </span>
         </div>
 
@@ -157,6 +189,7 @@ function StackingProjectCard({
                 <span>Source</span>
               </a>
 
+              {project.live && (
               <a
                 href={project.live}
                 target="_blank"
@@ -178,6 +211,7 @@ function StackingProjectCard({
                   />
                 </svg>
               </a>
+              )}
             </div>
           </div>
 
@@ -261,14 +295,14 @@ export default function Projects() {
       {/* ================= STACKING MOTION CARDS CONTAINER ================= */}
       <div className="relative z-10 w-full">
         {projects.map((project, i) => {
-          const targetScale = 1 - (projects.length - i) * 0.05;
+          const targetScale = 1 - (projects.length - i) * 0.04;
           return (
             <StackingProjectCard
               key={project.id}
               i={i}
               project={project}
               progress={scrollYProgress}
-              range={[i * 0.25, 1]}
+              range={[i / projects.length, 1]}
               targetScale={targetScale}
             />
           );
